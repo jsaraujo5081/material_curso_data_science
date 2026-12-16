@@ -75,8 +75,8 @@
 
 ### Capítulo 14 - Algoritmos de Optimización
 
-* **C14_Algoritmos_Optimizacion**:
-* **C14_Algoritmos_Optimizacion_Ej**:
+* **C14_Algoritmos_Optimizacion**: Caso de estudio para la creación de modelo con Clasificador Bayesiano que pronostique solicitantes de créditos que pueden caer en *default*, para practicar sobre algoritmos de optimización DFS y PSO que permitan seleccionar atributos y optimizar hiperparámetros a fin de mejorar la clidad y rendimiento de los pronósticos.
+* **C14_Algoritmos_Optimizacion_Ej**: Ejercicios a realizar de manera autónoma para conocer acerca de los algoritmos genéticos como mecanismos para la optimización matemática y la asignación eficiente de recursos.
 
 ## Modelamiento Predictivo Avanzado
 
